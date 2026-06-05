@@ -1,3 +1,7 @@
+# Live App Link
+https://time-off-frontend-web.vercel.app/
+
+
 # ExampleHR Time-Off Frontend
 
 A frontend application built for ExampleHR to manage employee time-off requests. The application seamlessly reconciles optimistic UI updates with an asynchronous, occasionally unreliable Human Capital Management (HCM) backend using a robust data-fetching and state management layer.
